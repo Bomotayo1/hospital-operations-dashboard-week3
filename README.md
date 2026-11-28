@@ -131,6 +131,6 @@ I wrote and ran the SQL checks myself and compared every result with an independ
 ## Author
 
 **Babatunde Omotayo** · AnalystLab Africa Experience Lab, Track A: Data Analytics
-![LinkedIn Profile](https://www.linkedin.com/in/omotayo-babatunde)
+[LinkedIn Profile](https://www.linkedin.com/in/omotayo-babatunde)
 
 #AnalystLabAfrica
