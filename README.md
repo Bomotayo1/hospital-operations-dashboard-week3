@@ -37,13 +37,13 @@ Four pages with a page navigator and Year, Encounter class and Payer slicers (sy
 | **Cost** | Payer coverage, claim cost and zero-coverage cards · average claim cost, coverage % and zero-coverage encounters by payer · payer table |
 | **Procedures** | Procedure types and procedures performed · top 10 most frequent procedures · highest average base cost (procedures performed 30+ times) |
 
-![Overview page](images/01_overview.png)
+![Overview page](images/01_overview.png.png)
 
-![Classes page](images/02_classes.png)
+![Classes page](images/02_class.png.png)
 
-![Cost page](images/03_cost.png)
+![Cost page](images/03_cost.png.png)
 
-![Procedures page](images/04_procedures.png)
+![Procedures page](images/04_procedures.png.png)
 
 ## 4. Data, model and method
 
