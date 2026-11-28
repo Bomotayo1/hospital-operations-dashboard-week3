@@ -1,1 +1,1 @@
-Dashboard page screenshots (01_overview.png, 02_classes.png, 03_cost.png, 04_procedures.png) and the validation screenshots go in this folder. Screenshots must not show any patient names, addresses or other identifying details.
+
