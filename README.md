@@ -122,7 +122,7 @@ The patient file contains names, addresses and coordinates. The data looks synth
 1. In SQL Server, create a new empty database (do not use the supplied MySQL setup script, which drops a database called `hospital_db`).
 2. Import each CSV with **Import Flat File**, all columns as `nvarchar(MAX)`. Name the tables `encounters`, `procedures`, `payers`, `organizations` and `patients_raw`.
 3. Run `sql/HospitalOps_Week3.sql`. Part 2 builds the clean tables (run it once).
-4. Open the `.pbix` in Power BI Desktop and point the data source at your server and database. Apply the theme with View › Themes › Browse for themes.
+4. Open the [PowerBI file](powerbi/HospitalOps.pbix) in Power BI Desktop and point the data source at your server and database. Apply the theme with View › Themes › Browse for themes.
 
 ## 12. How I worked
 
